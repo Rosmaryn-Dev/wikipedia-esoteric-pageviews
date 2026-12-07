@@ -1,4 +1,4 @@
-# Esoteric Topics on Wikipedia: Daily Pageviews 2016-2026 (v2)
+# Esoteric Topics on Wikipedia: Daily Pageviews 2016-2026
 
 Daily pageviews of 245 Wikipedia articles, from 1 January 2016 to 30 November 2026, in six language editions (German, English, Spanish, French, Italian, Portuguese). 185 series cover 33 esoteric and divination topics (astrology and the twelve signs, tarot, I Ching, numerology, alchemy, Kabbalah, Human Design, Reiki, chakras, feng shui and others). 60 series cover 10 control topics (astronomy, chemistry, mathematics, psychology, philosophy, religion, mythology, meditation, mindfulness, yoga), so that interest in esoteric subjects can be compared with interest in neighbouring scientific, scholarly and contemplative subjects. Every article is keyed to its Wikidata item, which makes the same topic comparable across languages.
 
@@ -65,11 +65,10 @@ Collected on 7 December 2026 with `collecte.py`: one request per article and acc
 - Redirects are not aggregated: only views of the article title itself are counted.
 - Wikimedia's bot filtering is imperfect; isolated spikes may come from automated traffic.
 
-## Version history
+## Related dataset
 
-- v1 (2026): monthly views, 33 esoteric topics, 185 series.
-- v2 (December 2026): daily views by access type, 10 control topics added (245 series), article creation dates, reference models.
+An earlier, separate dataset by the same author gives monthly pageviews for the 33 esoteric topics only (185 series, January 2016 to October 2026): *Wikipedia pageviews of esoteric topics in six languages, 2016-2026*, Figshare, https://doi.org/10.6084/m9.figshare.35106571. The present dataset is distinct: daily resolution, access types, 60 control series, article creation dates and reference models.
 
 ## Citation
 
-Oddos, B. (2026). Esoteric Topics on Wikipedia: Daily Pageviews 2016-2026 (v2). Rosmaryn Library. Licensed under CC BY 4.0.
+Oddos, B. (2026). Esoteric Topics on Wikipedia: Daily Pageviews 2016-2026. Rosmaryn Library. Licensed under CC BY 4.0.
