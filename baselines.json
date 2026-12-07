@@ -1,0 +1,68 @@
+{
+ "task": "91-day daily forecast, train <= 2026-08-31, test 2026-09-01..2026-11-30",
+ "series_evaluated": 244,
+ "overall": [
+  {
+   "model": "ets",
+   "series": 244,
+   "smape_mean": 27.184,
+   "smape_median": 23.033,
+   "mase_mean": 0.665,
+   "mase_median": 0.431
+  },
+  {
+   "model": "lightgbm",
+   "series": 244,
+   "smape_mean": 31.333,
+   "smape_median": 25.675,
+   "mase_mean": 0.775,
+   "mase_median": 0.532
+  },
+  {
+   "model": "seasonal_naive",
+   "series": 244,
+   "smape_mean": 30.638,
+   "smape_median": 25.034,
+   "mase_mean": 0.789,
+   "mase_median": 0.509
+  }
+ ],
+ "median_by_group": [
+  {
+   "model": "ets",
+   "group": "control",
+   "smape": 23.172,
+   "mase": 0.392
+  },
+  {
+   "model": "ets",
+   "group": "esoteric",
+   "smape": 22.933,
+   "mase": 0.434
+  },
+  {
+   "model": "lightgbm",
+   "group": "control",
+   "smape": 22.684,
+   "mase": 0.447
+  },
+  {
+   "model": "lightgbm",
+   "group": "esoteric",
+   "smape": 27.301,
+   "mase": 0.556
+  },
+  {
+   "model": "seasonal_naive",
+   "group": "control",
+   "smape": 24.813,
+   "mase": 0.434
+  },
+  {
+   "model": "seasonal_naive",
+   "group": "esoteric",
+   "smape": 25.087,
+   "mase": 0.522
+  }
+ ]
+}
